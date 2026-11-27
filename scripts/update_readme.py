@@ -117,14 +117,21 @@ TOOLS: dict[str, list[tuple[str, list[str]]]] = {
         ("C++", ["skill:cpp", "dev:cplusplus"]),
         ("Go", ["skill:go", "dev:go"]),
     ],
+    "Design": [
+        ("Figma", ["skill:figma", "dev:figma"]),
+        ("Framer", ["si:framer"]),
+    ],
+    "Tools": [
+        ("VS Code", ["skill:vscode", "dev:vscode"]),
+        ("Docker", ["skill:docker", "dev:docker"]),
+    ],
+    "Deploy": [
+        ("GitHub Pages", ["si:githubpages", "skill:github"]),
+        ("Cloudflare", ["skill:cloudflare", "dev:cloudflare"]),
+    ],
     "Version Control": [
         ("Git", ["skill:git", "dev:git"]),
         ("GitHub", ["skill:github", "dev:github"]),
-    ],
-      "Tools": [
-        ("Docker", ["skill:docker", "dev:docker"]),
-        ("VS Code", ["skill:vscode", "dev:vscode"]),
-        ("Cloudflare", ["skill:cloudflare", "dev:cloudflare"]),
     ],
 }
 
