@@ -1,11 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/banner-dark.svg" /><img src="./icons/banner-light.svg" width="100%" alt="banner" /></picture>
 
-<h1 align="center">Naell</h1>
-<p align="center">Just a guy who writes scripts.</p>
-
-<!-- GIFS:START -->
-<!-- GIFS:END -->
-
 ## About
 
 Hi, I'm Naell. I mostly write Lua and Luau, with some JavaScript on the side.
