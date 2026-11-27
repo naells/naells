@@ -94,11 +94,6 @@ GIFS: list[tuple[str, str, str]] = []
 # Devicon logos keep their own colors, so a logo that is black or very dark is
 # taken from Simple Icons or drawn as a glyph to stay visible on the dark tile.
 TOOLS: dict[str, list[tuple[str, list[str]]]] = {
-    "Scripting": [
-        ("Lua", ["skill:lua", "dev:lua"]),
-        ("Luau", ["dev:luau", "si:luau"]),
-        ("Python", ["skill:py", "dev:python"]),
-    ],
     "Web": [
         ("JavaScript", ["skill:js", "dev:javascript"]),
         ("TypeScript", ["skill:ts", "dev:typescript"]),
@@ -117,6 +112,11 @@ TOOLS: dict[str, list[tuple[str, list[str]]]] = {
         ("C", ["skill:c", "dev:c"]),
         ("C++", ["skill:cpp", "dev:cplusplus"]),
         ("Go", ["skill:go", "dev:go"]),
+    ],
+      "Scripting": [
+        ("Lua", ["skill:lua", "dev:lua"]),
+        ("Luau", ["dev:luau", "si:luau"]),
+        ("Python", ["skill:py", "dev:python"]),
     ],
     "Design": [
         ("Figma", ["skill:figma", "dev:figma"]),
