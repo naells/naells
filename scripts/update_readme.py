@@ -97,10 +97,34 @@ TOOLS: dict[str, list[tuple[str, list[str]]]] = {
     "Scripting": [
         ("Lua", ["skill:lua", "dev:lua"]),
         ("Luau", ["dev:luau", "si:luau"]),
+        ("Python", ["skill:py", "dev:python"]),
+    ],
+    "Web": [
+        ("JavaScript", ["skill:js", "dev:javascript"]),
+        ("TypeScript", ["skill:ts", "dev:typescript"]),
+        ("HTML", ["skill:html", "dev:html5"]),
+        ("CSS", ["skill:css", "dev:css3"]),
+        ("Node.js", ["skill:nodejs", "dev:nodejs"]),
+    ],
+    "Mobile": [
+        ("Flutter", ["skill:flutter", "dev:flutter"]),
+        ("Dart", ["skill:dart", "dev:dart"]),
+        ("Kotlin", ["skill:kotlin", "dev:kotlin"]),
+        ("Swift", ["skill:swift", "dev:swift"]),
+    ],
+    "Systems": [
+        ("C", ["skill:c", "dev:c"]),
+        ("C++", ["skill:cpp", "dev:cplusplus"]),
+        ("Go", ["skill:go", "dev:go"]),
     ],
     "Version Control": [
         ("Git", ["skill:git", "dev:git"]),
         ("GitHub", ["skill:github", "dev:github"]),
+    ],
+      "Tools": [
+        ("Docker", ["skill:docker", "dev:docker"]),
+        ("VS Code", ["skill:vscode", "dev:vscode"]),
+        ("Cloudflare", ["skill:cloudflare", "dev:cloudflare"]),
     ],
 }
 
