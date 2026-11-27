@@ -49,10 +49,6 @@ Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
 <!-- TOOLS:START -->
 <table align="center">
   <tr>
-    <td align="right"><b>Scripting</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/lua-dark.svg" /><img src="./icons/tools/lua-light.svg" width="40" height="40" alt="Lua" title="Lua" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/luau-dark.svg" /><img src="./icons/tools/luau-light.svg" width="40" height="40" alt="Luau" title="Luau" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/python-dark.svg" /><img src="./icons/tools/python-light.svg" width="40" height="40" alt="Python" title="Python" /></picture></td>
-  </tr>
-  <tr>
     <td align="right"><b>Web</b></td>
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/javascript-dark.svg" /><img src="./icons/tools/javascript-light.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/typescript-dark.svg" /><img src="./icons/tools/typescript-light.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/html-dark.svg" /><img src="./icons/tools/html-light.svg" width="40" height="40" alt="HTML" title="HTML" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/css-dark.svg" /><img src="./icons/tools/css-light.svg" width="40" height="40" alt="CSS" title="CSS" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/react-dark.svg" /><img src="./icons/tools/react-light.svg" width="40" height="40" alt="React" title="React" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/node-js-dark.svg" /><img src="./icons/tools/node-js-light.svg" width="40" height="40" alt="Node.js" title="Node.js" /></picture></td>
   </tr>
@@ -63,6 +59,10 @@ Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
   <tr>
     <td align="right"><b>Systems</b></td>
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C" title="C" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C++" title="C++" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/go-dark.svg" /><img src="./icons/tools/go-light.svg" width="40" height="40" alt="Go" title="Go" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Scripting</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/lua-dark.svg" /><img src="./icons/tools/lua-light.svg" width="40" height="40" alt="Lua" title="Lua" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/luau-dark.svg" /><img src="./icons/tools/luau-light.svg" width="40" height="40" alt="Luau" title="Luau" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/python-dark.svg" /><img src="./icons/tools/python-light.svg" width="40" height="40" alt="Python" title="Python" /></picture></td>
   </tr>
   <tr>
     <td align="right"><b>Design</b></td>
