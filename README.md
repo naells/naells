@@ -1,14 +1,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/banner-dark.svg" /><img src="./icons/banner-light.svg" width="100%" alt="banner" /></picture>
 
 <h1 align="center">Naell</h1>
-<p align="center">tagline...</p>
+<p align="center">Just a guy who writes scripts.</p>
 
 <!-- GIFS:START -->
 <!-- GIFS:END -->
 
 ## About
 
-about...
+Hi, I'm Naell. I mostly write Lua and Luau, with some JavaScript on the side.
+
+You can find my site at
+Main project: [getstealthx.site](https://getstealthx.site).
+Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
 
 ## Languages
 
