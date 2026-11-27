@@ -65,12 +65,20 @@ Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C" title="C" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C++" title="C++" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/go-dark.svg" /><img src="./icons/tools/go-light.svg" width="40" height="40" alt="Go" title="Go" /></picture></td>
   </tr>
   <tr>
-    <td align="right"><b>Version Control</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/git-dark.svg" /><img src="./icons/tools/git-light.svg" width="40" height="40" alt="Git" title="Git" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/github-dark.svg" /><img src="./icons/tools/github-light.svg" width="40" height="40" alt="GitHub" title="GitHub" /></picture></td>
+    <td align="right"><b>Design</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/figma-dark.svg" /><img src="./icons/tools/figma-light.svg" width="40" height="40" alt="Figma" title="Figma" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/framer-dark.svg" /><img src="./icons/tools/framer-light.svg" width="40" height="40" alt="Framer" title="Framer" /></picture></td>
   </tr>
   <tr>
     <td align="right"><b>Tools</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/docker-dark.svg" /><img src="./icons/tools/docker-light.svg" width="40" height="40" alt="Docker" title="Docker" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/vs-code-dark.svg" /><img src="./icons/tools/vs-code-light.svg" width="40" height="40" alt="VS Code" title="VS Code" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/cloudflare-dark.svg" /><img src="./icons/tools/cloudflare-light.svg" width="40" height="40" alt="Cloudflare" title="Cloudflare" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/vs-code-dark.svg" /><img src="./icons/tools/vs-code-light.svg" width="40" height="40" alt="VS Code" title="VS Code" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/docker-dark.svg" /><img src="./icons/tools/docker-light.svg" width="40" height="40" alt="Docker" title="Docker" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Deploy</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/github-pages-dark.svg" /><img src="./icons/tools/github-pages-light.svg" width="40" height="40" alt="GitHub Pages" title="GitHub Pages" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/cloudflare-dark.svg" /><img src="./icons/tools/cloudflare-light.svg" width="40" height="40" alt="Cloudflare" title="Cloudflare" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Version Control</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/git-dark.svg" /><img src="./icons/tools/git-light.svg" width="40" height="40" alt="Git" title="Git" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/github-dark.svg" /><img src="./icons/tools/github-light.svg" width="40" height="40" alt="GitHub" title="GitHub" /></picture></td>
   </tr>
 </table>
 <!-- TOOLS:END -->
