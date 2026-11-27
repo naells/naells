@@ -50,11 +50,27 @@ Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
 <table align="center">
   <tr>
     <td align="right"><b>Scripting</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/lua-dark.svg" /><img src="./icons/tools/lua-light.svg" width="40" height="40" alt="Lua" title="Lua" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/luau-dark.svg" /><img src="./icons/tools/luau-light.svg" width="40" height="40" alt="Luau" title="Luau" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/lua-dark.svg" /><img src="./icons/tools/lua-light.svg" width="40" height="40" alt="Lua" title="Lua" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/luau-dark.svg" /><img src="./icons/tools/luau-light.svg" width="40" height="40" alt="Luau" title="Luau" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/python-dark.svg" /><img src="./icons/tools/python-light.svg" width="40" height="40" alt="Python" title="Python" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Web</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/javascript-dark.svg" /><img src="./icons/tools/javascript-light.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/typescript-dark.svg" /><img src="./icons/tools/typescript-light.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/html-dark.svg" /><img src="./icons/tools/html-light.svg" width="40" height="40" alt="HTML" title="HTML" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/css-dark.svg" /><img src="./icons/tools/css-light.svg" width="40" height="40" alt="CSS" title="CSS" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/node-js-dark.svg" /><img src="./icons/tools/node-js-light.svg" width="40" height="40" alt="Node.js" title="Node.js" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Mobile</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/flutter-dark.svg" /><img src="./icons/tools/flutter-light.svg" width="40" height="40" alt="Flutter" title="Flutter" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/dart-dark.svg" /><img src="./icons/tools/dart-light.svg" width="40" height="40" alt="Dart" title="Dart" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/kotlin-dark.svg" /><img src="./icons/tools/kotlin-light.svg" width="40" height="40" alt="Kotlin" title="Kotlin" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/swift-dark.svg" /><img src="./icons/tools/swift-light.svg" width="40" height="40" alt="Swift" title="Swift" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Systems</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C" title="C" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/c-dark.svg" /><img src="./icons/tools/c-light.svg" width="40" height="40" alt="C++" title="C++" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/go-dark.svg" /><img src="./icons/tools/go-light.svg" width="40" height="40" alt="Go" title="Go" /></picture></td>
   </tr>
   <tr>
     <td align="right"><b>Version Control</b></td>
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/git-dark.svg" /><img src="./icons/tools/git-light.svg" width="40" height="40" alt="Git" title="Git" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/github-dark.svg" /><img src="./icons/tools/github-light.svg" width="40" height="40" alt="GitHub" title="GitHub" /></picture></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/docker-dark.svg" /><img src="./icons/tools/docker-light.svg" width="40" height="40" alt="Docker" title="Docker" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/vs-code-dark.svg" /><img src="./icons/tools/vs-code-light.svg" width="40" height="40" alt="VS Code" title="VS Code" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tools/cloudflare-dark.svg" /><img src="./icons/tools/cloudflare-light.svg" width="40" height="40" alt="Cloudflare" title="Cloudflare" /></picture></td>
   </tr>
 </table>
 <!-- TOOLS:END -->
