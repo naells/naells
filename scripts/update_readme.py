@@ -104,6 +104,7 @@ TOOLS: dict[str, list[tuple[str, list[str]]]] = {
         ("TypeScript", ["skill:ts", "dev:typescript"]),
         ("HTML", ["skill:html", "dev:html5"]),
         ("CSS", ["skill:css", "dev:css3"]),
+        ("React", ["skill:react", "dev:react"]),
         ("Node.js", ["skill:nodejs", "dev:nodejs"]),
     ],
     "Mobile": [
