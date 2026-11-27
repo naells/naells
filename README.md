@@ -25,12 +25,22 @@ Lua/Luau Obfuscator: [obf.getstealthx.site](https://obf.getstealthx.site).
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/lua-dark.svg" /><img src="./icons/langs/lua-light.svg" width="40" height="40" alt="Lua · 73.4%" title="Lua · 73.4%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/javascript-dark.svg" /><img src="./icons/langs/javascript-light.svg" width="40" height="40" alt="JavaScript · 21.6%" title="JavaScript · 21.6%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/luau-dark.svg" /><img src="./icons/langs/luau-light.svg" width="40" height="40" alt="Luau · 2.0%" title="Luau · 2.0%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/typescript-dark.svg" /><img src="./icons/langs/typescript-light.svg" width="40" height="40" alt="TypeScript · 1.3%" title="TypeScript · 1.3%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/css-dark.svg" /><img src="./icons/langs/css-light.svg" width="40" height="40" alt="CSS · 0.9%" title="CSS · 0.9%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/html-dark.svg" /><img src="./icons/langs/html-light.svg" width="40" height="40" alt="HTML · 0.6%" title="HTML · 0.6%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/c-dark.svg" /><img src="./icons/langs/c-light.svg" width="40" height="40" alt="C++ · 25.0%" title="C++ · 25.0%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/typescript-dark.svg" /><img src="./icons/langs/typescript-light.svg" width="40" height="40" alt="TypeScript · 21.2%" title="TypeScript · 21.2%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/dart-dark.svg" /><img src="./icons/langs/dart-light.svg" width="40" height="40" alt="Dart · 17.7%" title="Dart · 17.7%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/lua-dark.svg" /><img src="./icons/langs/lua-light.svg" width="40" height="40" alt="Lua · 12.3%" title="Lua · 12.3%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/javascript-dark.svg" /><img src="./icons/langs/javascript-light.svg" width="40" height="40" alt="JavaScript · 8.4%" title="JavaScript · 8.4%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/python-dark.svg" /><img src="./icons/langs/python-light.svg" width="40" height="40" alt="Python · 3.7%" title="Python · 3.7%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/kotlin-dark.svg" /><img src="./icons/langs/kotlin-light.svg" width="40" height="40" alt="Kotlin · 2.6%" title="Kotlin · 2.6%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/swift-dark.svg" /><img src="./icons/langs/swift-light.svg" width="40" height="40" alt="Swift · 1.9%" title="Swift · 1.9%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/go-dark.svg" /><img src="./icons/langs/go-light.svg" width="40" height="40" alt="Go · 1.7%" title="Go · 1.7%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/html-dark.svg" /><img src="./icons/langs/html-light.svg" width="40" height="40" alt="HTML · 1.2%" title="HTML · 1.2%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/java-dark.svg" /><img src="./icons/langs/java-light.svg" width="40" height="40" alt="Java · 0.9%" title="Java · 0.9%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/c-dark.svg" /><img src="./icons/langs/c-light.svg" width="40" height="40" alt="C · 0.9%" title="C · 0.9%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/objective-c-dark.svg" /><img src="./icons/langs/objective-c-light.svg" width="40" height="40" alt="Objective-C++ · 0.7%" title="Objective-C++ · 0.7%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/cmake-dark.svg" /><img src="./icons/langs/cmake-light.svg" width="40" height="40" alt="CMake · 0.4%" title="CMake · 0.4%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/objective-c-dark.svg" /><img src="./icons/langs/objective-c-light.svg" width="40" height="40" alt="Objective-C · 0.4%" title="Objective-C · 0.4%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/langs/luau-dark.svg" /><img src="./icons/langs/luau-light.svg" width="40" height="40" alt="Luau · 0.3%" title="Luau · 0.3%" /></picture>
 </p>
 <!-- LANGS:END -->
 
